@@ -61,7 +61,7 @@ a [target="_black"] {
       khoảng 2px giữa các ký tự. */
 .intro {
    font-size: 18px;
-   font: italic;
+   font-style: italic;
    line-height: 1.6rem;
 }
 .label {
@@ -92,13 +92,13 @@ a [target="_black"] {
       chiều cao bằng 10% chiều cao màn hình, nền màu tím #9b59b6. */
 .stat {
    font-size: 20px;
-   .num  {
-      font-size: 2rem;
-   }
+}
+.stat .num  {
+   font-size: 2rem;
 }
 .bar {
-   width: 50%;
-   height: 10%;
+   width: 50vw;
+   height: 10vh;
    background-color: #9b59b6;
 }
 
@@ -112,11 +112,11 @@ a [target="_black"] {
    - viền liền nét dày 2px màu xanh đậm #1f4e79;
    - cách đều trên dưới 16px, và tự căn giữa theo chiều ngang. */
 .card {
-   position: absolute;
+   box-sizing: border-box;
    width: 300px;
-   border: 20px;
-   margin: 2px #1f4e79;
-   padding: 16px;
+   padding: 20px;
+   margin: 2px solid #1f4e79;
+   margin: 16px auto;
    text-align: center;
 }
 
@@ -125,11 +125,11 @@ a [target="_black"] {
       cách đoạn văn bên dưới 8px.
    b) Đoạn văn nằm trong khối "card": không có khoảng cách xung quanh. */
 .card h3 {
-      top: 0;
-      bottom: 8px;
+      margin-top: 0;
+      margin-bottom: 8px;
    }
 .card p {
-
+   margin: 0;
 }
 /* ---------------------------------------------------------------------
    PHẦN 5: ĐỊNH VỊ (POSITION)
