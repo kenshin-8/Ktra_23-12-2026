@@ -19,10 +19,10 @@
       phải có màu chữ xám đậm #333.
    b) Chỉ mục đầu tiên trong danh sách có class "menu" (mục li có class
       "item") được tô nền màu vàng nhạt #fff3cd. */
-#content {
+#content p {
   color: #333;
 }
-.menu > .item {
+.menu > .item:first-child {
    background-color: #fff3cd;
 }
 
@@ -31,11 +31,13 @@
       chữ màu đỏ #c0392b.
    b) Danh sách có class "menu" không hiển thị dấu chấm đầu dòng,
       không có khoảng cách thừa xung quanh. */
-a {
+a [target="_black"] {
       color: #c0392b;
 }
 .menu {
-
+   list-style: none;
+   margin: 0;
+   padding: 0;
 }
 /* ---------------------------------------------------------------------
    PHẦN 2: FONT CHỮ VÀ MÀU SẮC
@@ -47,7 +49,7 @@ a {
    - font chữ ưu tiên Georgia, nếu không có thì dùng font serif bất kỳ. */
 .title {
    font-size: 28px;
-   font: bold;
+   font-weight: bold;
    color: #1f4e79;
    font-family: Georgia, 'Times New Roman', Times, serif;
 }
@@ -127,7 +129,7 @@ a {
       bottom: 8px;
    }
 .card p {
-   
+
 }
 /* ---------------------------------------------------------------------
    PHẦN 5: ĐỊNH VỊ (POSITION)
