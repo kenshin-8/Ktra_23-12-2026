@@ -31,7 +31,7 @@
       chữ màu đỏ #c0392b.
    b) Danh sách có class "menu" không hiển thị dấu chấm đầu dòng,
       không có khoảng cách thừa xung quanh. */
-a [target="_black"] {
+a[target="_blank"] {
       color: #c0392b;
 }
 .menu {
